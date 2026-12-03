@@ -4,8 +4,8 @@
   "type": "module",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon -L server.js",
-    "start": "node server.js"
+    "dev": "node init && nodemon -L server.js",
+    "start": "node init && node server.js"
   },
   "dependencies": {
     "@googlemaps/google-maps-services-js": "^3.4.2",
